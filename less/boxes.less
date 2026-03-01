@@ -1,0 +1,31 @@
+.makeBox(@color, @size) {
+    background: @color;
+    width: @size;
+    height: @size;
+    border: @border-style;
+    border-radius: @radius;
+}
+
+.box-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 600px;
+    background: lightgray;
+}
+
+.box.red {
+    .makeBox(@red, 100px);
+}
+
+.box.blue {
+    .makeBox(@blue, 200px);
+}
+
+.box.green {
+    .makeBox(@green, 250px);
+}
+
+.box.purple {
+    .makeBox(@purple, 50px);
+}
